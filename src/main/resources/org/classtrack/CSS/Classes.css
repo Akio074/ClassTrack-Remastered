@@ -1,0 +1,19 @@
+.ClassesLabels{
+    -fx-text-fill: white;
+    -fx-font-size: 35;
+}
+.ClassContainers{
+    -fx-background-color:  #5f5f5f;
+    -fx-border-color:  #fefefe;
+    -fx-border-width: 3px;
+    -fx-background-radius: 25;
+    -fx-border-radius: 25;
+    -fx-spacing: 10;
+}
+.ClassBlock{
+    -fx-background-color: green;
+    -fx-background-radius: 25;
+    -fx-border-radius: 25;
+    -fx-border-width: 5;
+    -fx-border-color: black;
+}

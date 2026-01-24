@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.SplitPane?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.Circle?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="1080.0" prefWidth="1920.0" styleClass="Body" stylesheets="@CSS/Main.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.classtrack.ProfileController">
+   <children>
+      <VBox layoutX="22.0" layoutY="12.0" prefHeight="1080.0" prefWidth="1920.0" styleClass="BodyVBox" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+         <children>
+            <HBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="92.0">
+               <children>
+                  <ImageView fx:id="ClassTrackLogo" fitHeight="82.0" fitWidth="182.0" opacity="0.84" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@Images/Logo.png" />
+                     </image>
+                  </ImageView>
+                  <HBox fx:id="NavigationBar" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" nodeOrientation="RIGHT_TO_LEFT" prefHeight="82.0" prefWidth="1750.0" styleClass="NavigationHbox">
+                     <children>
+                        <Button fx:id="Profile" alignment="CENTER" contentDisplay="GRAPHIC_ONLY" maxHeight="82.0" maxWidth="82.0" minHeight="82.0" minWidth="82.0" mnemonicParsing="false" onAction="#profileButton" prefHeight="82.0" prefWidth="82.0" style="-fx-background-radius: 55;" styleClass="NavigationButton" text="Profile" textAlignment="CENTER">
+                           <graphic>
+                              <Circle id="ProfilePic" fx:id="ProfileLogo" fill="DODGERBLUE" radius="41.0" stroke="BLACK" strokeType="INSIDE" />
+                           </graphic>
+                        </Button>
+                        <Separator layoutX="694.0" layoutY="10.0" orientation="VERTICAL" prefHeight="200.0">
+                           <HBox.margin>
+                              <Insets bottom="15.0" top="15.0" />
+                           </HBox.margin>
+                        </Separator>
+                        <Button fx:id="Classes" alignment="CENTER" contentDisplay="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#classesButton" prefHeight="82.0" prefWidth="182.0" styleClass="NavigationButton" text="Classes" textFill="WHITE">
+                           <font>
+                              <Font size="30.0" />
+                           </font>
+                        </Button>
+                        <Separator layoutX="678.0" layoutY="10.0" orientation="VERTICAL" prefHeight="200.0">
+                           <HBox.margin>
+                              <Insets bottom="15.0" top="15.0" />
+                           </HBox.margin>
+                        </Separator>
+                        <Button fx:id="Schedule" alignment="CENTER" contentDisplay="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#scheduleButton" prefHeight="82.0" prefWidth="182.0" styleClass="NavigationButton" text="Schedule" textFill="WHITE">
+                           <font>
+                              <Font size="30.0" />
+                           </font>
+                        </Button>
+                        <Separator orientation="VERTICAL" prefHeight="200.0" prefWidth="0.0">
+                           <HBox.margin>
+                              <Insets bottom="15.0" top="15.0" />
+                           </HBox.margin>
+                        </Separator>
+                        <Button fx:id="Home" alignment="CENTER" contentDisplay="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#homeButton" prefHeight="82.0" prefWidth="182.0" styleClass="NavigationButton" text="Home" textFill="WHITE">
+                           <font>
+                              <Font size="30.0" />
+                           </font>
+                        </Button>
+                     </children>
+                     <HBox.margin>
+                        <Insets right="5.0" top="10.0" />
+                     </HBox.margin>
+                  </HBox>
+               </children>
+               <VBox.margin>
+                  <Insets bottom="20.0" right="20.0" top="20.0" />
+               </VBox.margin>
+            </HBox>
+            <SplitPane dividerPositions="0.19441517386722867" prefHeight="928.0" prefWidth="1900.0">
+               <items>
+                  <VBox prefHeight="926.0" prefWidth="366.0" styleClass="NavigationHbox">
+                     <children>
+                        <Button fx:id="Overview" mnemonicParsing="false" onAction="#overview" prefHeight="100.0" prefWidth="326.0" styleClass="NavigationButton" text="Profile" textFill="WHITE">
+                           <font>
+                              <Font size="25.0" />
+                           </font>
+                           <VBox.margin>
+                              <Insets bottom="10.0" top="10.0" />
+                           </VBox.margin>
+                        </Button>
+                        <Separator layoutX="30.0" layoutY="170.0" prefWidth="200.0">
+                           <padding>
+                              <Insets bottom="5.0" top="5.0" />
+                           </padding>
+                        </Separator>
+                        <Button layoutX="30.0" layoutY="193.0" mnemonicParsing="false" onAction="#updateInfo" prefHeight="100.0" prefWidth="326.0" styleClass="NavigationButton" text="Update Info" textFill="WHITE">
+                           <font>
+                              <Font size="25.0" />
+                           </font>
+                        </Button>
+                        <Separator layoutX="30.0" layoutY="170.0" prefWidth="200.0">
+                           <padding>
+                              <Insets bottom="5.0" top="5.0" />
+                           </padding>
+                        </Separator>
+                        <Button layoutX="30.0" layoutY="326.0" mnemonicParsing="false" onAction="#logout" prefHeight="100.0" prefWidth="326.0" styleClass="NavigationButton" text="Log out" textFill="WHITE">
+                           <font>
+                              <Font size="25.0" />
+                           </font>
+                        </Button>
+                        <Separator layoutX="30.0" layoutY="436.0" prefWidth="200.0">
+                           <padding>
+                              <Insets bottom="5.0" top="5.0" />
+                           </padding>
+                        </Separator>
+                     </children>
+                     <padding>
+                        <Insets left="20.0" right="20.0" top="30.0" />
+                     </padding>
+                  </VBox>
+                  <ScrollPane prefHeight="836.0" prefWidth="1526.0">
+                     <content>
+                        <VBox fx:id="Content" alignment="TOP_CENTER" fillWidth="false" prefHeight="926.0" prefWidth="1687.0" styleClass="Content" stylesheets="@CSS/Main.css" />
+                     </content>
+                  </ScrollPane>
+               </items>
+            </SplitPane>
+         </children>
+      </VBox>
+   </children>
+</AnchorPane>
